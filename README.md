@@ -5,7 +5,7 @@
 ## 1. 安装或更新
 
 1. 下载并安装 VS Code。[VS Code 官网下载](https://code.visualstudio.com/Download)
-2. [直接下载 Paper Reader v0.10.100（VSIX）](https://github.com/Eat-Shanyao/Paper-Reader-Releases/releases/download/v0.10.100/paper-reader-local-0.10.100.vsix)。
+2. [直接下载 Paper Reader v0.10.101（VSIX）](https://github.com/Eat-Shanyao/Paper-Reader-Releases/releases/download/v0.10.101/paper-reader-local-0.10.101.vsix)。
 3. 在 VS Code 左侧点 **① 扩展**，点面板右上方的 **② …**，选择 **③ 从 VSIX 安装**，再选中刚下载的 VSIX 文件。
 
    ![在 VS Code 中安装 VSIX。① 打开扩展面板，② 点更多操作，③ 选择从 VSIX 安装](docs/guide/install-vsix.png)
